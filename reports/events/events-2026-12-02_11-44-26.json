@@ -1,0 +1,39 @@
+{
+  "generated": "2026-12-02T11:44:26.844490",
+  "dry_run": false,
+  "new_agents": [],
+  "soft_deletes": [
+    {
+      "name": "Josh Strader",
+      "email": "jdstrader01@gmail.com",
+      "regions": [
+        "Cincinnati"
+      ],
+      "team": "The Buckner Group"
+    },
+    {
+      "name": "Marcos Castellanos",
+      "email": "realmk90@gmail.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": ""
+    },
+    {
+      "name": "Mary Rodenbucher",
+      "email": "realtormary445@gmail.com",
+      "regions": [
+        "Cleveland"
+      ],
+      "team": "The Blair Team"
+    }
+  ],
+  "purges": [
+    {
+      "name": "Rodney Washburn",
+      "email": "burns22.1974@gmail.com",
+      "softDeletedAt": "2026-10-29T23:14:22.605084+00:00"
+    }
+  ],
+  "reactivated": []
+}

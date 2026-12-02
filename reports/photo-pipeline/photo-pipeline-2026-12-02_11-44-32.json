@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-02T11:44:32.261461Z",
+  "mode": "LIVE",
+  "totalEvents": 6,
+  "acquired_a": 5,
+  "acquired_b": 0,
+  "kept_existing": 0,
+  "failed": 0,
+  "cooldown": 0,
+  "events": [
+    {
+      "name": "David Guyton",
+      "key": "272223",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-02T11:44:28.572538Z",
+      "status": "success",
+      "source": "boldtrail",
+      "sourceUrl": "https://s3.us-west-2.amazonaws.com/brokermint.production/avatars/518029.gif?v=1796071157"
+    },
+    {
+      "name": "Kara Buckner",
+      "key": "272280",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-02T11:44:29.134313Z",
+      "status": "success",
+      "source": "boldtrail",
+      "sourceUrl": "https://s3.us-west-2.amazonaws.com/brokermint.production/avatars/518086.gif?v=1796070858"
+    },
+    {
+      "name": "Nikki Harris",
+      "key": "272354",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-02T11:44:29.602713Z",
+      "status": "success",
+      "source": "boldtrail",
+      "sourceUrl": "https://s3.us-west-2.amazonaws.com/brokermint.production/avatars/518160.gif?v=1796136521"
+    },
+    {
+      "name": "Shannon Barker",
+      "key": "272379",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-02T11:44:30.229578Z",
+      "status": "success",
+      "source": "boldtrail",
+      "sourceUrl": "https://s3.us-west-2.amazonaws.com/brokermint.production/avatars/518185.gif?v=1796070899"
+    },
+    {
+      "name": "Shauna Boeke",
+      "key": "272381",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-02T11:44:30.598552Z",
+      "boldtrailFailure": "download_failed:HTTPError",
+      "loftyFailure": "parse:no_agent_card_div",
+      "status": "failed_kept_existing"
+    },
+    {
+      "name": "Tim Young",
+      "key": "272581",
+      "reason": "boldtrail_changed",
+      "attemptedAt": "2026-12-02T11:44:31.895281Z",
+      "status": "success",
+      "source": "boldtrail",
+      "sourceUrl": "https://s3.us-west-2.amazonaws.com/brokermint.production/avatars/518393.gif?v=1796052539"
+    }
+  ]
+}
