@@ -1837,13 +1837,13 @@
       "Columbus"
     ],
     "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/2024115/16/original_0d9e16a0-26c4-47e6-be73-94772f74c8d4.png",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272223.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/David-Guyton/8728638",
     "boldtrailId": "272223",
     "loftyId": 8728638,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "9b908c4d49ef",
     "hidden": false
   },
   {
@@ -2131,7 +2131,7 @@
     "name": "Emily Freiberger",
     "phone": "(937) 344-1882",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Ember & Elm",
     "teamLogo": "",
     "regions": [
       "Dayton"
@@ -3227,7 +3227,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "c532b9115a62",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-02T11:44:26.844277+00:00"
   },
   {
     "email": "julianedge2269@gmail.com",
@@ -3360,13 +3361,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/2024114/14/original_b691b885-536b-4cb2-8472-dfb527c39bcd.png",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272280.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/Kara-Buckner/8783446",
     "boldtrailId": "272280",
     "loftyId": 8783446,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "00193202d5a9",
     "hidden": false
   },
   {
@@ -4242,7 +4243,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "415d6483a26d",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-02T11:44:26.844306+00:00"
   },
   {
     "email": "jmhomes@mail.com",
@@ -4302,7 +4304,8 @@
     "source": "boldtrail-cleveland",
     "photoSource": "boldtrail",
     "photoSourceHash": "2cd104275d5e",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-02T11:44:26.844312+00:00"
   },
   {
     "email": "mroseteoli@gmail.com",
@@ -5016,13 +5019,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/202519/11/original_e1bb3565-6e38-431c-a766-6498e93f8530.png",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272354.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/Nikki-Harris/8657924",
     "boldtrailId": "272354",
     "loftyId": 8657924,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "5ca16673ad9a",
     "hidden": false
   },
   {
@@ -5387,27 +5390,6 @@
     "hidden": false
   },
   {
-    "email": "burns22.1974@gmail.com",
-    "name": "Rodney Washburn",
-    "phone": "(937) 604-9333",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272370.jpg",
-    "profileUrl": "https://glasshouserealty.com/agents/Rodney-Washburn/8917348",
-    "boldtrailId": "272370",
-    "loftyId": 8917348,
-    "source": "boldtrail",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "4e4c8641d286",
-    "hidden": true,
-    "softDeletedAt": "2026-10-29T23:14:22.605084+00:00"
-  },
-  {
     "email": "ronette@glasshouserealty.com",
     "name": "Ronette Davis",
     "phone": "(937) 418-9097",
@@ -5620,13 +5602,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "https://cdn.lofty.com/image/fs/user-info/2025422/15/original_873238d9-1018-44aa-bacc-5eea4a8a7ca2.jpeg",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272379.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/Shannon-Barker/8816656",
     "boldtrailId": "272379",
     "loftyId": 8816656,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "79567e097552",
     "hidden": false
   },
   {
@@ -6407,7 +6389,7 @@
     "loftyId": 8815828,
     "source": "boldtrail",
     "photoSource": "boldtrail",
-    "photoSourceHash": "feb3159a8550",
+    "photoSourceHash": "efc3f04753e4",
     "hidden": false
   },
   {
