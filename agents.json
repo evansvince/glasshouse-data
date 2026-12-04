@@ -3047,7 +3047,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "62c672e17afa",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-04T08:55:37.414246+00:00"
   },
   {
     "email": "jill@premierteamrealtors.com",
