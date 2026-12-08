@@ -2768,27 +2768,6 @@
     "hidden": false
   },
   {
-    "email": "janice.diane10@gmail.com",
-    "name": "Janice Collinsworth",
-    "phone": "(937) 361-4693",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/2025113/12/original_a2219b86-06d1-44c6-a0bd-c081084eaac8.jpeg",
-    "profileUrl": "https://glasshouserealty.com/agents/Janice-Collinsworth/8796570",
-    "boldtrailId": "272258",
-    "loftyId": 8796570,
-    "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
-    "hidden": true,
-    "softDeletedAt": "2026-11-05T20:37:25.020949+00:00"
-  },
-  {
     "email": "jared@wamsleygroup.com",
     "name": "Jared Wamsley",
     "phone": "(937) 701-5227",
@@ -5469,27 +5448,6 @@
     "photoSource": "boldtrail",
     "photoSourceHash": "1abfc5b6135d",
     "hidden": false
-  },
-  {
-    "email": "ryankirkwoodrealty@gmail.com",
-    "name": "Ryan Kirkwood",
-    "phone": "(440) 409-9945",
-    "title": "REALTOR\u00ae",
-    "team": "GPS Real Estate Team",
-    "teamLogo": "",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "",
-    "profileUrl": "",
-    "boldtrailId": "317708",
-    "loftyId": "",
-    "source": "boldtrail-cleveland",
-    "photoSource": "",
-    "photoSourceHash": "",
-    "hidden": true,
-    "softDeletedAt": "2026-11-05T20:37:25.021008+00:00"
   },
   {
     "email": "chasewithtschida@gmail.com",
