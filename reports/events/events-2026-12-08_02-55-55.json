@@ -1,0 +1,19 @@
+{
+  "generated": "2026-12-08T02:55:55.649012",
+  "dry_run": false,
+  "new_agents": [],
+  "soft_deletes": [],
+  "purges": [
+    {
+      "name": "Janice Collinsworth",
+      "email": "janice.diane10@gmail.com",
+      "softDeletedAt": "2026-11-05T20:37:25.020949+00:00"
+    },
+    {
+      "name": "Ryan Kirkwood",
+      "email": "ryankirkwoodrealty@gmail.com",
+      "softDeletedAt": "2026-11-05T20:37:25.021008+00:00"
+    }
+  ],
+  "reactivated": []
+}
