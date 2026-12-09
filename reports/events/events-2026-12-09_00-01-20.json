@@ -1,0 +1,17 @@
+{
+  "generated": "2026-12-09T00:01:20.081935",
+  "dry_run": false,
+  "new_agents": [],
+  "soft_deletes": [
+    {
+      "name": "Matthew Watercutter",
+      "email": "matthew.watercutter@glasshouserealty.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": ""
+    }
+  ],
+  "purges": [],
+  "reactivated": []
+}
