@@ -4405,7 +4405,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "2c0afd8ecb6d",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-09T00:01:20.081787+00:00"
   },
   {
     "email": "meagan@glasshouserealty.com",
