@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-10T04:03:34.623471",
+  "dry_run": false,
+  "new_agents": [],
+  "soft_deletes": [],
+  "purges": [
+    {
+      "name": "Missy Zink",
+      "email": "missy.asacoxhomes@gmail.com",
+      "softDeletedAt": "2026-11-09T22:57:37.197069+00:00"
+    }
+  ],
+  "reactivated": []
+}
