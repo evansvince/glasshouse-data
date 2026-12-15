@@ -1,0 +1,29 @@
+{
+  "generated": "2026-12-15T10:45:47.833536",
+  "dry_run": false,
+  "new_agents": [
+    {
+      "name": "Tabitha Vaughn",
+      "email": "tabitha.vaughn@glasshouserealty.com",
+      "regions": [
+        "Cleveland"
+      ],
+      "team": "",
+      "office": "",
+      "boldtrailId": "326673",
+      "has_photo": false
+    }
+  ],
+  "soft_deletes": [
+    {
+      "name": "Jennifer Schiavone",
+      "email": "jen@daytonrealestatecrush.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "Dayton Real Estate Crush"
+    }
+  ],
+  "purges": [],
+  "reactivated": []
+}
