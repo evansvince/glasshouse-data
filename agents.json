@@ -1492,6 +1492,26 @@
     "hidden": false
   },
   {
+    "email": "chris.dunne@glasshouserealty.com",
+    "name": "Chris Dunne",
+    "phone": "(216) 284-9282",
+    "title": "Agent",
+    "team": "The Blair Team",
+    "teamLogo": "https://evansvince.github.io/glasshouse-data/team-logos/Blair_Team_White_Background.png",
+    "regions": [
+      "Cleveland"
+    ],
+    "office": "",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/295644.jpg",
+    "profileUrl": "https://www.zillow.com/profile/ChrisDunneRealty",
+    "boldtrailId": "295644",
+    "loftyId": null,
+    "source": "boldtrail-cleveland",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "ce3444d9afeb",
+    "hidden": false
+  },
+  {
     "email": "endreshomes@gmail.com",
     "name": "Chris Endres",
     "phone": "(937) 367-0779",
@@ -1549,26 +1569,6 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "e2b10d2df8c0",
-    "hidden": false
-  },
-  {
-    "email": "chris.dunne@glasshouserealty.com",
-    "name": "Christopher Dunne",
-    "phone": "",
-    "title": "Agent",
-    "team": "The Blair Team",
-    "teamLogo": "https://evansvince.github.io/glasshouse-data/team-logos/Blair_Team_White_Background.png",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/295644.jpg",
-    "profileUrl": "https://www.zillow.com/profile/ChrisDunneRealty",
-    "boldtrailId": "295644",
-    "loftyId": null,
-    "source": "boldtrail-cleveland",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "ce3444d9afeb",
     "hidden": false
   },
   {
@@ -2772,7 +2772,7 @@
     "name": "Jared Wamsley",
     "phone": "(937) 701-5227",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Zahedi Kloth Group",
     "teamLogo": "",
     "regions": [
       "Dayton"
@@ -2885,7 +2885,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "ed93a0cae1ff",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-15T10:45:47.833371+00:00"
   },
   {
     "email": "jenny@glasshouserealty.com",
@@ -4312,7 +4313,7 @@
     "name": "Matt Allen",
     "phone": "(937) 475-8876",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Zahedi Kloth Group",
     "teamLogo": "",
     "regions": [
       "Dayton"
@@ -6049,6 +6050,26 @@
     "source": "boldtrail-cleveland",
     "photoSource": "boldtrail",
     "photoSourceHash": "2ee84d1f83bd",
+    "hidden": false
+  },
+  {
+    "email": "tabitha.vaughn@glasshouserealty.com",
+    "name": "Tabitha Vaughn",
+    "phone": "(216) 312-1280",
+    "title": "REALTOR\u00ae",
+    "team": "",
+    "teamLogo": "",
+    "regions": [
+      "Cleveland"
+    ],
+    "office": "",
+    "photo": "",
+    "profileUrl": "",
+    "boldtrailId": "326673",
+    "loftyId": "",
+    "source": "boldtrail-cleveland",
+    "photoSource": "",
+    "photoSourceHash": "",
     "hidden": false
   },
   {
