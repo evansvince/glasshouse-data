@@ -1,0 +1,17 @@
+{
+  "generated": "2026-12-17T18:21:39.088878",
+  "dry_run": false,
+  "new_agents": [],
+  "soft_deletes": [
+    {
+      "name": "Ashlea Roe",
+      "email": "ashlea.roe@glasshouserealty.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": ""
+    }
+  ],
+  "purges": [],
+  "reactivated": []
+}
