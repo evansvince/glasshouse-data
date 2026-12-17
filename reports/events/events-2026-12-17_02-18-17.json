@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-17T02:18:17.925110",
+  "dry_run": false,
+  "new_agents": [],
+  "soft_deletes": [],
+  "purges": [
+    {
+      "name": "Ashley Stubbs",
+      "email": "ashley.stubbs@glasshouserealty.com",
+      "softDeletedAt": "2026-11-16T22:51:22.477258+00:00"
+    }
+  ],
+  "reactivated": []
+}
