@@ -701,7 +701,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "564c47735a52",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-17T18:21:39.088686+00:00"
   },
   {
     "email": "ashley@glasshouserealty.com",
