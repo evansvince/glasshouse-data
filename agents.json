@@ -1369,7 +1369,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "94ebdb08ac2d",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-17T22:45:24.379174+00:00"
   },
   {
     "email": "cassie.gutt@gmail.com",
