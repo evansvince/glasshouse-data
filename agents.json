@@ -784,27 +784,6 @@
     "hidden": false
   },
   {
-    "email": "ashley.stubbs@glasshouserealty.com",
-    "name": "Ashley Stubbs",
-    "phone": "(216) 906-0525",
-    "title": "Agent",
-    "team": "The Sams Group",
-    "teamLogo": "https://evansvince.github.io/glasshouse-data/team-logos/The_Sams_Team_White_Background.png",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/293096.jpg",
-    "profileUrl": "https://www.zillow.com/profile/ashleystubbs%20asacoxhomes",
-    "boldtrailId": "293096",
-    "loftyId": null,
-    "source": "boldtrail-cleveland",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "b1ffb8f62efd",
-    "hidden": true,
-    "softDeletedAt": "2026-11-16T22:51:22.477258+00:00"
-  },
-  {
     "email": "austin.zeleny@glasshouserealty.com",
     "name": "Austin Zeleny",
     "phone": "(440) 231-3154",
