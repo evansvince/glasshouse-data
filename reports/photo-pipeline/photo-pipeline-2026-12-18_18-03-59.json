@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-18T18:03:59.447108Z",
+  "mode": "LIVE",
+  "totalEvents": 2,
+  "acquired_a": 1,
+  "acquired_b": 0,
+  "kept_existing": 0,
+  "failed": 0,
+  "cooldown": 1,
+  "events": [
+    {
+      "name": "Debbie Compton",
+      "key": "302118",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-18T18:03:58.086813Z",
+      "status": "success",
+      "source": "boldtrail",
+      "sourceUrl": "https://s3.us-west-2.amazonaws.com/brokermint.production/avatars/617831.gif?v=1797609119"
+    },
+    {
+      "name": "Shauna Boeke",
+      "key": "272381",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-18T18:03:59.223661Z",
+      "boldtrailFailure": "download_failed:HTTPError",
+      "status": "lofty_cooldown"
+    }
+  ]
+}

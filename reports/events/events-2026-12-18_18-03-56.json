@@ -1,0 +1,20 @@
+{
+  "generated": "2026-12-18T18:03:56.362527",
+  "dry_run": false,
+  "new_agents": [
+    {
+      "name": "Debbie Compton",
+      "email": "debbiecompton8@gmail.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "",
+      "office": "",
+      "boldtrailId": "302118",
+      "has_photo": true
+    }
+  ],
+  "soft_deletes": [],
+  "purges": [],
+  "reactivated": []
+}
