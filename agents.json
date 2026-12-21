@@ -5191,27 +5191,6 @@
     "hidden": false
   },
   {
-    "email": "reenapatelrealty@gmail.com",
-    "name": "Reena Patel",
-    "phone": "(270) 945-6833",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272364.jpg",
-    "profileUrl": "https://glasshouserealty.com/reena-patel",
-    "boldtrailId": "272364",
-    "loftyId": "",
-    "source": "boldtrail",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "82ee0d253ce4",
-    "hidden": true,
-    "softDeletedAt": "2026-11-19T21:26:31.708189+00:00"
-  },
-  {
     "email": "rhondacox2020@outlook.com",
     "name": "Rhonda Cox",
     "phone": "(937) 677-2847",
@@ -6618,7 +6597,7 @@
     "name": "Tyler Hicks",
     "phone": "(937) 321-0569",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Hicks Home Group",
     "teamLogo": "",
     "regions": [
       "Dayton",
