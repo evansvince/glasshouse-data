@@ -1948,7 +1948,7 @@
     "hidden": false
   },
   {
-    "email": "debbiecompton8@gmail.com",
+    "email": "debbie.compton@glasshouserealty.com",
     "name": "Debbie Compton",
     "phone": "(937) 356-9424",
     "title": "REALTOR\u00ae",
@@ -3414,7 +3414,7 @@
   },
   {
     "email": "katiekeegan@glasshouserealty.com",
-    "name": "Katie Keegan",
+    "name": "Katie Allen",
     "phone": "(937) 979-7284",
     "title": "REALTOR\u00ae",
     "team": "",
@@ -5790,7 +5790,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "8f51cb252355",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-23T00:25:22.222403+00:00"
   },
   {
     "email": "spencer.barlow@glasshouserealty.com",
