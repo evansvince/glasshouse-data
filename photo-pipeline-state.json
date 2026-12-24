@@ -1,9 +1,9 @@
 {
   "agentRetries": {
     "272381": {
-      "failureCount": 24,
-      "lastAttemptAt": "2026-12-23T19:33:07.603129Z",
-      "lastAttemptRun": 524,
+      "failureCount": 25,
+      "lastAttemptAt": "2026-12-24T19:29:24.395177Z",
+      "lastAttemptRun": 526,
       "lastFailedReason": "A:download_failed:HTTPError,B:parse:no_agent_card_div"
     },
     "313358": {
@@ -13,5 +13,5 @@
       "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
     }
   },
-  "runCounter": 525
+  "runCounter": 526
 }
