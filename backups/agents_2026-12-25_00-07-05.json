@@ -688,7 +688,7 @@
     "name": "Ashlea Roe",
     "phone": "(937) 789-7722",
     "title": "REALTOR\u00ae",
-    "team": "The Envision Group",
+    "team": "",
     "teamLogo": "",
     "regions": [
       "Dayton"
@@ -701,7 +701,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "564c47735a52",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-17T18:21:39.088686+00:00"
   },
   {
     "email": "ashley@glasshouserealty.com",
@@ -782,27 +783,6 @@
     "photoSource": "boldtrail",
     "photoSourceHash": "36f5ccef0b13",
     "hidden": false
-  },
-  {
-    "email": "ashley.stubbs@glasshouserealty.com",
-    "name": "Ashley Stubbs",
-    "phone": "(216) 906-0525",
-    "title": "Agent",
-    "team": "The Sams Group",
-    "teamLogo": "https://evansvince.github.io/glasshouse-data/team-logos/The_Sams_Team_White_Background.png",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/293096.jpg",
-    "profileUrl": "https://www.zillow.com/profile/ashleystubbs%20asacoxhomes",
-    "boldtrailId": "293096",
-    "loftyId": null,
-    "source": "boldtrail-cleveland",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "b1ffb8f62efd",
-    "hidden": true,
-    "softDeletedAt": "2026-11-16T22:51:22.477258+00:00"
   },
   {
     "email": "austin.zeleny@glasshouserealty.com",
@@ -1389,7 +1369,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "94ebdb08ac2d",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-17T22:45:24.379174+00:00"
   },
   {
     "email": "cassie.gutt@gmail.com",
@@ -1492,6 +1473,26 @@
     "hidden": false
   },
   {
+    "email": "chris.dunne@glasshouserealty.com",
+    "name": "Chris Dunne",
+    "phone": "(216) 284-9282",
+    "title": "Agent",
+    "team": "The Blair Team",
+    "teamLogo": "https://evansvince.github.io/glasshouse-data/team-logos/Blair_Team_White_Background.png",
+    "regions": [
+      "Cleveland"
+    ],
+    "office": "",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/295644.jpg",
+    "profileUrl": "https://www.zillow.com/profile/ChrisDunneRealty",
+    "boldtrailId": "295644",
+    "loftyId": null,
+    "source": "boldtrail-cleveland",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "ce3444d9afeb",
+    "hidden": false
+  },
+  {
     "email": "endreshomes@gmail.com",
     "name": "Chris Endres",
     "phone": "(937) 367-0779",
@@ -1549,26 +1550,6 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "e2b10d2df8c0",
-    "hidden": false
-  },
-  {
-    "email": "chris.dunne@glasshouserealty.com",
-    "name": "Christopher Dunne",
-    "phone": "",
-    "title": "Agent",
-    "team": "The Blair Team",
-    "teamLogo": "https://evansvince.github.io/glasshouse-data/team-logos/Blair_Team_White_Background.png",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/295644.jpg",
-    "profileUrl": "https://www.zillow.com/profile/ChrisDunneRealty",
-    "boldtrailId": "295644",
-    "loftyId": null,
-    "source": "boldtrail-cleveland",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "ce3444d9afeb",
     "hidden": false
   },
   {
@@ -1837,13 +1818,13 @@
       "Columbus"
     ],
     "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/2024115/16/original_0d9e16a0-26c4-47e6-be73-94772f74c8d4.png",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272223.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/David-Guyton/8728638",
     "boldtrailId": "272223",
     "loftyId": 8728638,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "9b908c4d49ef",
     "hidden": false
   },
   {
@@ -1964,6 +1945,26 @@
     "source": "boldtrail-cleveland",
     "photoSource": "boldtrail",
     "photoSourceHash": "864c025caee4",
+    "hidden": false
+  },
+  {
+    "email": "debbie.compton@glasshouserealty.com",
+    "name": "Debbie Compton",
+    "phone": "(937) 356-9424",
+    "title": "REALTOR\u00ae",
+    "team": "",
+    "teamLogo": "",
+    "regions": [
+      "Dayton"
+    ],
+    "office": "",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/302118.jpg",
+    "profileUrl": "https://glasshouserealty.com/debbie-compton",
+    "boldtrailId": "302118",
+    "loftyId": "",
+    "source": "boldtrail",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "ac7bd26ee567",
     "hidden": false
   },
   {
@@ -2131,7 +2132,7 @@
     "name": "Emily Freiberger",
     "phone": "(937) 344-1882",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Ember & Elm",
     "teamLogo": "",
     "regions": [
       "Dayton"
@@ -2768,32 +2769,11 @@
     "hidden": false
   },
   {
-    "email": "janice.diane10@gmail.com",
-    "name": "Janice Collinsworth",
-    "phone": "(937) 361-4693",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/2025113/12/original_a2219b86-06d1-44c6-a0bd-c081084eaac8.jpeg",
-    "profileUrl": "https://glasshouserealty.com/agents/Janice-Collinsworth/8796570",
-    "boldtrailId": "272258",
-    "loftyId": 8796570,
-    "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
-    "hidden": true,
-    "softDeletedAt": "2026-11-05T20:37:25.020949+00:00"
-  },
-  {
     "email": "jared@wamsleygroup.com",
     "name": "Jared Wamsley",
     "phone": "(937) 701-5227",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Zahedi Kloth Group",
     "teamLogo": "",
     "regions": [
       "Dayton"
@@ -2906,7 +2886,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "ed93a0cae1ff",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-15T10:45:47.833371+00:00"
   },
   {
     "email": "jenny@glasshouserealty.com",
@@ -3047,7 +3028,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "62c672e17afa",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-04T08:55:37.414246+00:00"
   },
   {
     "email": "jill@premierteamrealtors.com",
@@ -3227,7 +3209,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "c532b9115a62",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-02T11:44:26.844277+00:00"
   },
   {
     "email": "julianedge2269@gmail.com",
@@ -3360,13 +3343,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/2024114/14/original_b691b885-536b-4cb2-8472-dfb527c39bcd.png",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272280.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/Kara-Buckner/8783446",
     "boldtrailId": "272280",
     "loftyId": 8783446,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "00193202d5a9",
     "hidden": false
   },
   {
@@ -3431,7 +3414,7 @@
   },
   {
     "email": "katiekeegan@glasshouserealty.com",
-    "name": "Katie Keegan",
+    "name": "Katie Allen",
     "phone": "(937) 979-7284",
     "title": "REALTOR\u00ae",
     "team": "",
@@ -3702,27 +3685,6 @@
     "photoSource": "boldtrail",
     "photoSourceHash": "a40e7edcbe67",
     "hidden": false
-  },
-  {
-    "email": "kimrobinson@glasshouserealty.com",
-    "name": "Kim Robinson",
-    "phone": "(937) 469-3143",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://cdn.lofty.com/image/fs/user-info/2025826/11/original_e72bc307-3e02-49be-b9e8-c94fb7a65e9a.jpeg",
-    "profileUrl": "https://glasshouserealty.com/agents/Kim-Robinson/8844373",
-    "boldtrailId": "272293",
-    "loftyId": 8844373,
-    "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
-    "hidden": true,
-    "softDeletedAt": "2026-10-28T18:48:09.875313+00:00"
   },
   {
     "email": "kimberlyl@glasshouserealty.com",
@@ -4263,7 +4225,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "415d6483a26d",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-02T11:44:26.844306+00:00"
   },
   {
     "email": "jmhomes@mail.com",
@@ -4323,7 +4286,8 @@
     "source": "boldtrail-cleveland",
     "photoSource": "boldtrail",
     "photoSourceHash": "2cd104275d5e",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-02T11:44:26.844312+00:00"
   },
   {
     "email": "mroseteoli@gmail.com",
@@ -4350,7 +4314,7 @@
     "name": "Matt Allen",
     "phone": "(937) 475-8876",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Zahedi Kloth Group",
     "teamLogo": "",
     "regions": [
       "Dayton"
@@ -4443,7 +4407,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "2c0afd8ecb6d",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-09T00:01:20.081787+00:00"
   },
   {
     "email": "meagan@glasshouserealty.com",
@@ -4806,27 +4771,6 @@
     "hidden": false
   },
   {
-    "email": "missy.asacoxhomes@gmail.com",
-    "name": "Missy Zink",
-    "phone": "",
-    "title": "Team Agent",
-    "team": "Admin Team",
-    "teamLogo": "",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "https://lh3.googleusercontent.com/d/1XPenvzKpr98LrljY7t9IOr2AyzXWeCQO",
-    "profileUrl": "https://www.zillow.com/profile/AsaCoxHomes",
-    "boldtrailId": "287022",
-    "loftyId": null,
-    "source": "boldtrail-cleveland",
-    "photoSource": "",
-    "photoSourceHash": "",
-    "hidden": true,
-    "softDeletedAt": "2026-11-09T22:57:37.197069+00:00"
-  },
-  {
     "email": "misty@glasshouserealty.com",
     "name": "Misty Vincent",
     "phone": "(513) 282-8354",
@@ -5037,13 +4981,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "https://cdn.chime.me/image/fs/user-info/202519/11/original_e1bb3565-6e38-431c-a766-6498e93f8530.png",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272354.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/Nikki-Harris/8657924",
     "boldtrailId": "272354",
     "loftyId": 8657924,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "5ca16673ad9a",
     "hidden": false
   },
   {
@@ -5247,27 +5191,6 @@
     "hidden": false
   },
   {
-    "email": "reenapatelrealty@gmail.com",
-    "name": "Reena Patel",
-    "phone": "(270) 945-6833",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272364.jpg",
-    "profileUrl": "https://glasshouserealty.com/reena-patel",
-    "boldtrailId": "272364",
-    "loftyId": "",
-    "source": "boldtrail",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "82ee0d253ce4",
-    "hidden": true,
-    "softDeletedAt": "2026-11-19T21:26:31.708189+00:00"
-  },
-  {
     "email": "rhondacox2020@outlook.com",
     "name": "Rhonda Cox",
     "phone": "(937) 677-2847",
@@ -5408,27 +5331,6 @@
     "hidden": false
   },
   {
-    "email": "burns22.1974@gmail.com",
-    "name": "Rodney Washburn",
-    "phone": "(937) 604-9333",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272370.jpg",
-    "profileUrl": "https://glasshouserealty.com/agents/Rodney-Washburn/8917348",
-    "boldtrailId": "272370",
-    "loftyId": 8917348,
-    "source": "boldtrail",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "4e4c8641d286",
-    "hidden": true,
-    "softDeletedAt": "2026-10-29T23:14:22.605084+00:00"
-  },
-  {
     "email": "ronette@glasshouserealty.com",
     "name": "Ronette Davis",
     "phone": "(937) 418-9097",
@@ -5507,27 +5409,6 @@
     "photoSource": "boldtrail",
     "photoSourceHash": "1abfc5b6135d",
     "hidden": false
-  },
-  {
-    "email": "ryankirkwoodrealty@gmail.com",
-    "name": "Ryan Kirkwood",
-    "phone": "(440) 409-9945",
-    "title": "REALTOR\u00ae",
-    "team": "GPS Real Estate Team",
-    "teamLogo": "",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "",
-    "profileUrl": "",
-    "boldtrailId": "317708",
-    "loftyId": "",
-    "source": "boldtrail-cleveland",
-    "photoSource": "",
-    "photoSourceHash": "",
-    "hidden": true,
-    "softDeletedAt": "2026-11-05T20:37:25.021008+00:00"
   },
   {
     "email": "chasewithtschida@gmail.com",
@@ -5641,13 +5522,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "https://cdn.lofty.com/image/fs/user-info/2025422/15/original_873238d9-1018-44aa-bacc-5eea4a8a7ca2.jpeg",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272379.jpg",
     "profileUrl": "https://glasshouserealty.com/agents/Shannon-Barker/8816656",
     "boldtrailId": "272379",
     "loftyId": 8816656,
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "79567e097552",
     "hidden": false
   },
   {
@@ -5909,7 +5790,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "8f51cb252355",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-23T00:25:22.222403+00:00"
   },
   {
     "email": "spencer.barlow@glasshouserealty.com",
@@ -6149,6 +6031,26 @@
     "source": "boldtrail-cleveland",
     "photoSource": "boldtrail",
     "photoSourceHash": "2ee84d1f83bd",
+    "hidden": false
+  },
+  {
+    "email": "tabitha.vaughn@glasshouserealty.com",
+    "name": "Tabitha Vaughn",
+    "phone": "(216) 312-1280",
+    "title": "REALTOR\u00ae",
+    "team": "",
+    "teamLogo": "",
+    "regions": [
+      "Cleveland"
+    ],
+    "office": "",
+    "photo": "",
+    "profileUrl": "",
+    "boldtrailId": "326673",
+    "loftyId": "",
+    "source": "boldtrail-cleveland",
+    "photoSource": "",
+    "photoSourceHash": "",
     "hidden": false
   },
   {
@@ -6428,7 +6330,7 @@
     "loftyId": 8815828,
     "source": "boldtrail",
     "photoSource": "boldtrail",
-    "photoSourceHash": "feb3159a8550",
+    "photoSourceHash": "efc3f04753e4",
     "hidden": false
   },
   {
@@ -6696,7 +6598,7 @@
     "name": "Tyler Hicks",
     "phone": "(937) 321-0569",
     "title": "REALTOR\u00ae",
-    "team": "",
+    "team": "Hicks Home Group",
     "teamLogo": "",
     "regions": [
       "Dayton",
