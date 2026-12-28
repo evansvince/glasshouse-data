@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-28T23:19:22.345029Z",
+  "mode": "LIVE",
+  "totalEvents": 4,
+  "acquired_a": 0,
+  "acquired_b": 0,
+  "kept_existing": 0,
+  "failed": 0,
+  "cooldown": 0,
+  "events": [
+    {
+      "name": "Cameron Piper",
+      "key": "328203",
+      "reason": "no_photo_at_all",
+      "attemptedAt": "2026-12-28T23:19:17.466743Z",
+      "boldtrailFailure": "avatar_added_false",
+      "loftyFailure": "parse:no_agent_card_div",
+      "status": "failed_no_photo"
+    },
+    {
+      "name": "Natalie Correa",
+      "key": "328199",
+      "reason": "no_photo_at_all",
+      "attemptedAt": "2026-12-28T23:19:18.586216Z",
+      "boldtrailFailure": "avatar_added_false",
+      "loftyFailure": "parse:no_agent_card_div",
+      "status": "failed_no_photo"
+    },
+    {
+      "name": "Shauna Boeke",
+      "key": "272381",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2026-12-28T23:19:19.769252Z",
+      "boldtrailFailure": "download_failed:HTTPError",
+      "loftyFailure": "parse:no_agent_card_div",
+      "status": "failed_kept_existing"
+    },
+    {
+      "name": "Vicky Piper",
+      "key": "328191",
+      "reason": "no_photo_at_all",
+      "attemptedAt": "2026-12-28T23:19:21.161814Z",
+      "boldtrailFailure": "avatar_added_false",
+      "loftyFailure": "parse:no_agent_card_div",
+      "status": "failed_no_photo"
+    }
+  ]
+}

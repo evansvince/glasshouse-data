@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-28T23:19:16.061028",
+  "dry_run": false,
+  "new_agents": [
+    {
+      "name": "Vicky Piper",
+      "email": "vicky+1@vickypiper.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "Piper Real Estate Group",
+      "office": "",
+      "boldtrailId": "328191",
+      "has_photo": false
+    },
+    {
+      "name": "Natalie Correa",
+      "email": "natalie@correa-realestate.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "Piper Real Estate Group",
+      "office": "",
+      "boldtrailId": "328199",
+      "has_photo": false
+    },
+    {
+      "name": "Cameron Piper",
+      "email": "cameron@piperrealestategroup.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "Piper Real Estate Group",
+      "office": "",
+      "boldtrailId": "328203",
+      "has_photo": false
+    }
+  ],
+  "soft_deletes": [],
+  "purges": [],
+  "reactivated": []
+}
