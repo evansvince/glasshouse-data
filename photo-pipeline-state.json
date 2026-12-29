@@ -12,6 +12,18 @@
       "lastAttemptRun": 421,
       "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
     },
+    "326145": {
+      "failureCount": 1,
+      "lastAttemptAt": "2026-12-29T20:44:41.867255Z",
+      "lastAttemptRun": 531,
+      "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
+    },
+    "327305": {
+      "failureCount": 1,
+      "lastAttemptAt": "2026-12-29T20:44:43.104467Z",
+      "lastAttemptRun": 531,
+      "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
+    },
     "328191": {
       "failureCount": 1,
       "lastAttemptAt": "2026-12-28T23:19:22.338926Z",
@@ -31,5 +43,5 @@
       "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
     }
   },
-  "runCounter": 530
+  "runCounter": 531
 }

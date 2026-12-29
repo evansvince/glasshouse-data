@@ -2728,6 +2728,26 @@
     "hidden": false
   },
   {
+    "email": "james@hickshomegroup.com",
+    "name": "James Nagel",
+    "phone": "(937) 321-7108",
+    "title": "REALTOR\u00ae",
+    "team": "Hicks Home Group",
+    "teamLogo": "",
+    "regions": [
+      "Dayton"
+    ],
+    "office": "",
+    "photo": "",
+    "profileUrl": "https://glasshouserealty.com/james-nagel",
+    "boldtrailId": "326145",
+    "loftyId": "",
+    "source": "boldtrail",
+    "photoSource": "",
+    "photoSourceHash": "",
+    "hidden": false
+  },
+  {
     "email": "james@daytonrealestatecrush.com",
     "name": "James Ricker",
     "phone": "(937) 638-6236",
@@ -3433,7 +3453,7 @@
     "hidden": false
   },
   {
-    "email": "katiekeegan@glasshouserealty.com",
+    "email": "katieallenhomes@outlook.com",
     "name": "Katie Allen",
     "phone": "(937) 979-7284",
     "title": "REALTOR\u00ae",
@@ -5131,6 +5151,26 @@
     "hidden": false
   },
   {
+    "email": "pam.williams@glasshouserealty.com",
+    "name": "Pam Williams",
+    "phone": "(937) 418-0957",
+    "title": "REALTOR\u00ae",
+    "team": "",
+    "teamLogo": "",
+    "regions": [
+      "Dayton"
+    ],
+    "office": "",
+    "photo": "",
+    "profileUrl": "https://glasshouserealty.com/pam-williams",
+    "boldtrailId": "327305",
+    "loftyId": "",
+    "source": "boldtrail",
+    "photoSource": "",
+    "photoSourceHash": "",
+    "hidden": false
+  },
+  {
     "email": "pilarsellshome@gmail.com",
     "name": "Pilar Cason-Noland",
     "phone": "(937) 212-4956",
@@ -5408,7 +5448,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "304587342213",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-29T20:44:39.247734+00:00"
   },
   {
     "email": "ruth.asacoxhomes@gmail.com",
@@ -5569,7 +5610,8 @@
     "source": "boldtrail",
     "photoSource": "boldtrail",
     "photoSourceHash": "79567e097552",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-29T20:44:39.247746+00:00"
   },
   {
     "email": "sharistover22@yahoo.com",
@@ -6702,7 +6744,8 @@
     "team": "Piper Real Estate Group",
     "teamLogo": "",
     "regions": [
-      "Dayton"
+      "Dayton",
+      "Cincinnati"
     ],
     "office": "",
     "photo": "",
