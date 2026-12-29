@@ -1,0 +1,48 @@
+{
+  "generated": "2026-12-29T20:44:39.247932",
+  "dry_run": false,
+  "new_agents": [
+    {
+      "name": "James Nagel",
+      "email": "james@hickshomegroup.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "Hicks Home Group",
+      "office": "",
+      "boldtrailId": "326145",
+      "has_photo": false
+    },
+    {
+      "name": "Pam Williams",
+      "email": "pam.williams@glasshouserealty.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "",
+      "office": "",
+      "boldtrailId": "327305",
+      "has_photo": false
+    }
+  ],
+  "soft_deletes": [
+    {
+      "name": "Ronnie Menachem",
+      "email": "ronnie@glasshouserealty.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": ""
+    },
+    {
+      "name": "Shannon Barker",
+      "email": "shannon@glasshouserealty.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": ""
+    }
+  ],
+  "purges": [],
+  "reactivated": []
+}
