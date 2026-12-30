@@ -1280,13 +1280,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/328203.jpg",
     "profileUrl": "https://glasshouserealty.com/cameron-piper",
     "boldtrailId": "328203",
     "loftyId": "",
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "429af9c07b33",
     "hidden": false
   },
   {
@@ -1703,7 +1703,8 @@
     "source": "boldtrail-cleveland",
     "photoSource": "boldtrail",
     "photoSourceHash": "f14170b7ab24",
-    "hidden": false
+    "hidden": true,
+    "softDeletedAt": "2026-12-30T23:15:30.206738+00:00"
   },
   {
     "email": "dtate_realestate@yahoo.com",
@@ -4901,13 +4902,13 @@
       "Dayton"
     ],
     "office": "",
-    "photo": "",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/328199.jpg",
     "profileUrl": "https://glasshouserealty.com/natalie-correa",
     "boldtrailId": "328199",
     "loftyId": "",
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "aa49da61f444",
     "hidden": false
   },
   {
@@ -5152,7 +5153,7 @@
   },
   {
     "email": "pam.williams@glasshouserealty.com",
-    "name": "Pam Williams",
+    "name": "Pamela Williams",
     "phone": "(937) 418-0957",
     "title": "REALTOR\u00ae",
     "team": "",
@@ -6737,7 +6738,7 @@
     "hidden": false
   },
   {
-    "email": "vicky+1@vickypiper.com",
+    "email": "vicky@vickypiper.com",
     "name": "Vicky Piper",
     "phone": "(937) 790-8290",
     "title": "REALTOR\u00ae",
@@ -6748,13 +6749,13 @@
       "Cincinnati"
     ],
     "office": "",
-    "photo": "",
+    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/328191.jpg",
     "profileUrl": "https://glasshouserealty.com/vicky-piper",
     "boldtrailId": "328191",
     "loftyId": "",
     "source": "boldtrail",
-    "photoSource": "",
-    "photoSourceHash": "",
+    "photoSource": "boldtrail",
+    "photoSourceHash": "87b346232113",
     "hidden": false
   },
   {

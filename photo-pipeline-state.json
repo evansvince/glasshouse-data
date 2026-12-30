@@ -13,35 +13,17 @@
       "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
     },
     "326145": {
-      "failureCount": 1,
-      "lastAttemptAt": "2026-12-29T20:44:41.867255Z",
-      "lastAttemptRun": 531,
+      "failureCount": 2,
+      "lastAttemptAt": "2026-12-30T23:15:34.558082Z",
+      "lastAttemptRun": 533,
       "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
     },
     "327305": {
-      "failureCount": 1,
-      "lastAttemptAt": "2026-12-29T20:44:43.104467Z",
-      "lastAttemptRun": 531,
-      "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
-    },
-    "328191": {
       "failureCount": 2,
-      "lastAttemptAt": "2026-12-30T01:51:04.961206Z",
-      "lastAttemptRun": 532,
-      "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
-    },
-    "328199": {
-      "failureCount": 2,
-      "lastAttemptAt": "2026-12-30T01:51:02.504543Z",
-      "lastAttemptRun": 532,
-      "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
-    },
-    "328203": {
-      "failureCount": 2,
-      "lastAttemptAt": "2026-12-30T01:51:01.350191Z",
-      "lastAttemptRun": 532,
+      "lastAttemptAt": "2026-12-30T23:15:36.224605Z",
+      "lastAttemptRun": 533,
       "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
     }
   },
-  "runCounter": 532
+  "runCounter": 533
 }
