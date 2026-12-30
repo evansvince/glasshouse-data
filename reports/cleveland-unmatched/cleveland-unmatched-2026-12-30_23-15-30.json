@@ -1,0 +1,26 @@
+{
+  "generated": "2026-12-30T23:15:30.207002",
+  "dry_run": false,
+  "description": "Cleveland spreadsheet records with no BoldTrail match. Currently preserved on the site. Review and decide which should be retained vs soft-deleted.",
+  "count": 2,
+  "records": [
+    {
+      "name": "Dan Kanuk",
+      "email": "dan.kanuk@glasshouserealty.com",
+      "team": "Asa Cox Homes",
+      "regions": [
+        "Cleveland"
+      ],
+      "source": "boldtrail-cleveland"
+    },
+    {
+      "name": "Mary Rodenbucher",
+      "email": "realtormary445@gmail.com",
+      "team": "The Blair Team",
+      "regions": [
+        "Cleveland"
+      ],
+      "source": "boldtrail-cleveland"
+    }
+  ]
+}

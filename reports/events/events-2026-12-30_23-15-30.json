@@ -1,0 +1,17 @@
+{
+  "generated": "2026-12-30T23:15:30.207002",
+  "dry_run": false,
+  "new_agents": [],
+  "soft_deletes": [
+    {
+      "name": "Dan Kanuk",
+      "email": "dan.kanuk@glasshouserealty.com",
+      "regions": [
+        "Cleveland"
+      ],
+      "team": "Asa Cox Homes"
+    }
+  ],
+  "purges": [],
+  "reactivated": []
+}
