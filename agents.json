@@ -3233,27 +3233,6 @@
     "hidden": false
   },
   {
-    "email": "jdstrader01@gmail.com",
-    "name": "Josh Strader",
-    "phone": "(937) 510-3578",
-    "title": "REALTOR\u00ae",
-    "team": "The Buckner Group",
-    "teamLogo": "",
-    "regions": [
-      "Cincinnati"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/302753.jpg",
-    "profileUrl": "https://glasshouserealty.com/josh-strader",
-    "boldtrailId": "302753",
-    "loftyId": "",
-    "source": "boldtrail",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "c532b9115a62",
-    "hidden": true,
-    "softDeletedAt": "2026-12-02T11:44:26.844277+00:00"
-  },
-  {
     "email": "julianedge2269@gmail.com",
     "name": "Julian Edge",
     "phone": "(216) 240-7967",
@@ -4249,27 +4228,6 @@
     "hidden": false
   },
   {
-    "email": "realmk90@gmail.com",
-    "name": "Marcos Castellanos",
-    "phone": "(765) 464-9563",
-    "title": "REALTOR\u00ae",
-    "team": "",
-    "teamLogo": "",
-    "regions": [
-      "Dayton"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/272318.jpg",
-    "profileUrl": "https://glasshouserealty.com/agents/Marcos-Castellanos/8726297",
-    "boldtrailId": "272318",
-    "loftyId": 8726297,
-    "source": "boldtrail",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "415d6483a26d",
-    "hidden": true,
-    "softDeletedAt": "2026-12-02T11:44:26.844306+00:00"
-  },
-  {
     "email": "jmhomes@mail.com",
     "name": "Maria Blake",
     "phone": "(937) 231-9515",
@@ -4308,27 +4266,6 @@
     "photoSource": "boldtrail",
     "photoSourceHash": "e7504a89aa43",
     "hidden": false
-  },
-  {
-    "email": "realtormary445@gmail.com",
-    "name": "Mary Rodenbucher",
-    "phone": "(330) 209-8219",
-    "title": "Agent",
-    "team": "The Blair Team",
-    "teamLogo": "https://evansvince.github.io/glasshouse-data/team-logos/Blair_Team_White_Background.png",
-    "regions": [
-      "Cleveland"
-    ],
-    "office": "",
-    "photo": "https://evansvince.github.io/glasshouse-data/agent-photos/293458.jpg",
-    "profileUrl": "https://www.zillow.com/profile/realtormary445",
-    "boldtrailId": "293458",
-    "loftyId": null,
-    "source": "boldtrail-cleveland",
-    "photoSource": "boldtrail",
-    "photoSourceHash": "2cd104275d5e",
-    "hidden": true,
-    "softDeletedAt": "2026-12-02T11:44:26.844312+00:00"
   },
   {
     "email": "mroseteoli@gmail.com",

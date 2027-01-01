@@ -13,17 +13,17 @@
       "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
     },
     "326145": {
-      "failureCount": 3,
-      "lastAttemptAt": "2026-12-31T20:29:47.619091Z",
-      "lastAttemptRun": 535,
-      "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
+      "failureCount": 4,
+      "lastAttemptAt": "2027-01-01T20:49:29.204662Z",
+      "lastAttemptRun": 537,
+      "lastFailedReason": "A:avatar_added_false,B:page_fetch_failed"
     },
     "327305": {
-      "failureCount": 3,
-      "lastAttemptAt": "2026-12-31T20:29:48.816183Z",
-      "lastAttemptRun": 535,
-      "lastFailedReason": "A:avatar_added_false,B:parse:no_agent_card_div"
+      "failureCount": 4,
+      "lastAttemptAt": "2027-01-01T20:49:30.457690Z",
+      "lastAttemptRun": 537,
+      "lastFailedReason": "A:avatar_added_false,B:page_fetch_failed"
     }
   },
-  "runCounter": 536
+  "runCounter": 537
 }
