@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2027-01-02T01:56:42.066032Z",
+  "mode": "LIVE",
+  "totalEvents": 3,
+  "acquired_a": 0,
+  "acquired_b": 1,
+  "kept_existing": 0,
+  "failed": 0,
+  "cooldown": 2,
+  "events": [
+    {
+      "name": "James Nagel",
+      "key": "326145",
+      "reason": "no_photo_at_all",
+      "attemptedAt": "2027-01-02T01:56:39.660788Z",
+      "boldtrailFailure": "avatar_added_false",
+      "status": "lofty_cooldown"
+    },
+    {
+      "name": "Pamela Williams",
+      "key": "327305",
+      "reason": "no_photo_at_all",
+      "attemptedAt": "2027-01-02T01:56:39.660806Z",
+      "boldtrailFailure": "avatar_added_false",
+      "status": "lofty_cooldown"
+    },
+    {
+      "name": "Shauna Boeke",
+      "key": "272381",
+      "reason": "upgrade_to_boldtrail",
+      "attemptedAt": "2027-01-02T01:56:39.660813Z",
+      "boldtrailFailure": "download_failed:HTTPError",
+      "status": "success",
+      "source": "lofty",
+      "sourceUrl": "https://cdn.chime.me/image/fs/user-info/2024719/16/w600_original_428606f9-4059-44db-85ef-bd35f5dd7b43-png.webp"
+    }
+  ]
+}

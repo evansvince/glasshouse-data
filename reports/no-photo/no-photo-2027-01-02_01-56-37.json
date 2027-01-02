@@ -1,0 +1,52 @@
+{
+  "generated": "2027-01-02T01:56:37.943420",
+  "dry_run": false,
+  "description": "Agents on site with no profile photo. Upload a headshot to BoldTrail to populate. The sync pulls it on the next cycle.",
+  "count": 4,
+  "agents": [
+    {
+      "name": "Austin Zeleny",
+      "email": "austin.zeleny@glasshouserealty.com",
+      "regions": [
+        "Cleveland"
+      ],
+      "team": "",
+      "source": "boldtrail-cleveland",
+      "boldtrailId": "307268",
+      "loftyId": ""
+    },
+    {
+      "name": "James Nagel",
+      "email": "james@hickshomegroup.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "Hicks Home Group",
+      "source": "boldtrail",
+      "boldtrailId": "326145",
+      "loftyId": ""
+    },
+    {
+      "name": "Pamela Williams",
+      "email": "pam.williams@glasshouserealty.com",
+      "regions": [
+        "Dayton"
+      ],
+      "team": "",
+      "source": "boldtrail",
+      "boldtrailId": "327305",
+      "loftyId": ""
+    },
+    {
+      "name": "Tabitha Vaughn",
+      "email": "tabitha.vaughn@glasshouserealty.com",
+      "regions": [
+        "Cleveland"
+      ],
+      "team": "",
+      "source": "boldtrail-cleveland",
+      "boldtrailId": "326673",
+      "loftyId": ""
+    }
+  ]
+}
